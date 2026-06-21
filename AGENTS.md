@@ -9,6 +9,9 @@
 5. **VERIFY BEFORE CHECKING OFF:** You are FORBIDDEN from marking a task as complete in `TASKS.md` until you have actively verified that the file creation, blueprint generation, or documentation edit was fully successful.
 6. **STRICT ARTIFACT BAN:** You are strictly PROHIBITED from creating new artifacts or using the AI artifact system (e.g., `implementation_plan.md`, `task.md`, `walkthrough.md`). We strictly use the project files.
 7. **STRICT NO-EXECUTION POLICY:** Never start coding, making API calls, or executing tasks immediately. You MUST always document the detailed issue in `ISSUES_REPORT.md` or create a detailed, specific task in `TASKS.md` first. You must then STOP and wait for explicit user approval and a "task execution ask" before taking any action.
+8. **Project Initialization:** When starting a new template project, first ensure that the directory is initialized with the standard subfolders (`assets/`, `docs/`, `marketing/`, `setup_guide/`, `notion_screenshots/`) and standard assets (such as `moorish_dev_logo.png` inside `assets/`) before adding code or databases.
+9. **Strict MCP Tool Integration:** You MUST prioritize using MCP tools (such as the `notion`, `monday`, `apify`, `github`, and standard workspace search/replace tools) for all workspace interactions. Do not implement custom API code, mock structures, or make raw network requests where MCP tools exist.
+10. **Project Continuance & Active Handover:** Active development must check `TASKS.md` and `ISSUES_REPORT.md` first to continue previous work smoothly. Never work outside of tracked items.
 
 ## 🧭 Product Directive
 
@@ -17,13 +20,8 @@
 **Price Point:** $249
 **Brand:** Moorish Dev | Logo: `moorish_dev_logo.png`
 
-To understand the full business logic, read `docs/Master_Strategy.md` first.
-
-- **Notion** is the "Storefront/Lead Magnet" (where the template lives).
-- **Monday.com** is the "Core Value" (high-ticket affiliate commissions — see `docs/Affiliate Links Rules.md`).
-- **Relay.app** is the "Automation Engine" (team-friendly, human-in-the-loop collaborative workflows).
-- **Apify** is the "Lead Source" (Google Maps Scraper + Website Crawler — affiliate links apply).
-- **Strict Folder Isolation:** This folder is a fully isolated product. Never reference or copy files from `LeadFlow_Engine_Make` or `LeadFlow_Engine_n8n`.
+## 🎨 Aesthetic Guidelines
+- **Cover Images (Main & Subpages):** Notion cover images must be formatted/generated to a **5:2 aspect ratio** (1500x600 pixels) for the main dashboard cover, and a **5:1 aspect ratio** (1500x300 pixels) for subpage cover images, to prevent poor cropping and maintain brand consistency. All covers must reside in the `assets/` directory (e.g., `assets/cover_image.png` and `assets/subpage_cover.png`).
 
 ## 🛠️ Available MCP Tools
 
@@ -36,7 +34,7 @@ The following MCP servers are connected and available to use during task executi
 | **apify** | `call-actor`, `get-actor-run`, `get-dataset-items` | Triggering scrapers and fetching results |
 | **github** | `create_or_update_file`, `push_files`, `get_file_contents` | Version control of playbooks if needed |
 
-> ⚠️ **Rule:** Always use MCP tools instead of raw API calls where available. Never hardcode API keys into any file.
+> ⚠️ **Rule:** Always use MCP tools (such as Notion, Monday, Apify, and Github servers) instead of raw API calls where available. Never hardcode API keys into any file. Prioritize tools over writing custom sync scripts.
 
 ## 📋 Task Creation Protocol
 
